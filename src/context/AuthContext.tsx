@@ -5,7 +5,7 @@ import axios from 'axios';
 import { useRouter, usePathname } from 'next/navigation';
 
 const AuthContext = createContext(null);
-
+// віві
 export const api = axios.create({
   baseURL: process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3001',
 });
@@ -81,7 +81,7 @@ export const AuthProvider = ({ children }) => {
       const { token, ...userData } = response.data;
       localStorage.setItem('token', token);
       setUser(userData);
-      
+
       if (userData.role === 1) {
         router.push('/');
       } else {
