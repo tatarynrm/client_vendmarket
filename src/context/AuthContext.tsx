@@ -9,7 +9,7 @@ const AuthContext = createContext(null);
 export const api = axios.create({
   baseURL: process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3001',
 });
-
+// dssdd
 // Automatically inject JWT Token to all API Requests
 api.interceptors.request.use((config) => {
   if (typeof window !== 'undefined') {
